@@ -17,6 +17,8 @@ notepad-- 绿色免费的文本编辑工具，内含文件对比工具。可快�
 
 ![支持文本单词高亮](http://www.itdp.cn/static/img/upload/20220627.png)
 
+![支持文件夹查找替换字段](http://www.itdp.cn/static/img/upload/20220802.png)
+
 ![支持二进制文件显示和跳转查看。](http://www.itdp.cn/static/img/upload/2022052502.png)
 
 ![支持文件夹/文件同步及对比，文件编码批量转换](http://www.itdp.cn/static/img/upload/2021123103.png)
