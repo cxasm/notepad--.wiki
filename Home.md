@@ -12,6 +12,12 @@ notepad-- 绿色免费的文本编辑工具，内含文件对比工具。可快�
 
 解压即用! 绿色免费! 随处拷贝即可使用! 欢迎大家免费使用。
 
+支持皮肤切换
+
+![2022080801](https://user-images.githubusercontent.com/42246867/183382639-4d47cf31-75a3-4132-951a-887c4f64ed10.png)
+
+![2022080802](https://user-images.githubusercontent.com/42246867/183382657-c5e2cae0-8e0b-475d-b621-b24f10d95a39.png)
+
 
 ![支持文本文件编辑。](http://www.itdp.cn/static/img/upload/20220525.png)
 
