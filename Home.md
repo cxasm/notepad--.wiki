@@ -12,14 +12,14 @@ notepad-- 绿色免费的文本编辑工具，内含文件对比工具。可快�
 
 解压即用! 绿色免费! 随处拷贝即可使用! 欢迎大家免费使用。
 
+支持mac m1 x64系统
+![2022-09-04 16 02 04](https://user-images.githubusercontent.com/42246867/188303979-ce71e5ca-49ec-4e5f-8809-7ee4d85c0ddc.png)
+
 支持皮肤切换
 
 ![2022080801](https://user-images.githubusercontent.com/42246867/183382639-4d47cf31-75a3-4132-951a-887c4f64ed10.png)
 
 ![2022080802](https://user-images.githubusercontent.com/42246867/183382657-c5e2cae0-8e0b-475d-b621-b24f10d95a39.png)
-
-
-![支持文本文件编辑。](http://www.itdp.cn/static/img/upload/20220525.png)
 
 ![支持文本单词高亮](http://www.itdp.cn/static/img/upload/20220627.png)
 
@@ -27,10 +27,6 @@ notepad-- 绿色免费的文本编辑工具，内含文件对比工具。可快�
 
 ![支持二进制文件显示和跳转查看。](http://www.itdp.cn/static/img/upload/2022052502.png)
 
-![支持文件夹/文件同步及对比，文件编码批量转换](http://www.itdp.cn/static/img/upload/2021123103.png)
-
 ![支持文件夹对比及同步](http://www.itdp.cn/static/img/upload/202110302.png)
 
 ![支持文件对比及同步，编辑修改，撤销修改等](http://www.itdp.cn/static/img/upload/202110303.png)
-
-![支持文件编码批量修改](http://www.itdp.cn/static/img/upload/202110304.png)
