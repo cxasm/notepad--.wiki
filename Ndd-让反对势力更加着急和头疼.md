@@ -1,6 +1,6 @@
-本文写作声明：该文是反击知乎匿名网友挑事诋毁[ndd](https://www.zhihu.com/search?q=ndd&search_source=Entity&hybrid_search_source=Entity&hybrid_search_extra=%7B%22sourceType%22%3A%22answer%22%2C%22sourceId%22%3A2887835668%7D)的反击之帖，并非ndd主动发起讨伐行为，请网友理解。ndd行国产可替代之道，光明正大。
+本文写作声明：该文是反击知乎匿名网友挑事诋毁ndd的反击之帖，并非ndd主动发起讨伐行为，请网友理解。ndd行国产可替代之道，光明正大。
 
-澄清：何为[npp](https://www.zhihu.com/search?q=npp&search_source=Entity&hybrid_search_source=Entity&hybrid_search_extra=%7B%22sourceType%22%3A%22answer%22%2C%22sourceId%22%3A2887835668%7D)的走G？即公然承认npp的观点，并且为之站台宣传，则是npp走G。该问答的发起人，毫无疑问就是npp走G。"至于npp走G，说全部npp用户都是走G"，绝不是ndd作者观点，是npp走G恶意歪曲的观点，ndd表示反对。"至于npp走G，说全部npp用户都是走G"，如此观点，可见npp走G之用心险恶！在严重诋毁ndd的同时，更不惜拉上所有npp用户去垫背！
+澄清：何为npp的走狗？即公然承认npp的观点，并且为之站台宣传，则是npp走狗。该问答的发起人，毫无疑问就是npp走狗。"至于npp走狗，说全部npp用户都是走狗"，绝不是ndd作者观点，是npp走狗恶意歪曲的观点，ndd表示反对。"至于npp走狗，说全部npp用户都是走狗"，如此观点，可见npp走狗之用心险恶！在严重诋毁ndd的同时，更不惜拉上所有npp用户去垫背！
 
 话题发起人，看似不偏不倚，实则挺npp的观点，诋毁ndd，阴阳怪气。截图保存该匿名发起人的留言如下：自问自答，恶意诋毁ndd，躲在暗地里面的蛆虫一般，吐着恶心的观点，和npp如出一辙。
 ![image](https://user-images.githubusercontent.com/42246867/221338551-5460d570-b18d-48c6-8182-735f93be2b6a.png)
